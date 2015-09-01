@@ -1,0 +1,1 @@
+*This page will be used to formulate an essay on the topics brought up in "The Growth Mindset" by Carol Dweck.*
